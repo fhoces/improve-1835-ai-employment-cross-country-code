@@ -1,0 +1,7 @@
+file	address	date	sha256
+frs/mturk_mapping_matrix.dta	https://raw.githubusercontent.com/AIOE-Data/AIOE/main/Input/mturk_mapping_matrix.dta (Felten, Raj and Seamans, public repository)	2026-12-28	22e8ec467acedd11924c64c5e5d13e665447ee67fb4b3a52d717cebe0cca14ee
+frs/application_list.dta	https://raw.githubusercontent.com/AIOE-Data/AIOE/main/Input/application_list.dta (Felten, Raj and Seamans, public repository)	2026-12-28	38726553400e526d61db50cc50d06dd0eed499614c609f28438fa9f25f5feffc
+frs/AIOE_AIIE_and_AIGE_Construction.do	https://raw.githubusercontent.com/AIOE-Data/AIOE/main/Input/AIOE,%20AIIE,%20and%20AIGE%20Construction.do (Felten, Raj and Seamans, public repository)	2026-12-28	eea9639788339673e524c1c4f893ec4cefd8a5066df133dc35e175d794e68a71
+(not copied) PIAAC round 1 public-use files, 21 countries	https://webfs.oecd.org/piaac/cy1-puf-data/CSV/ (read on 28 Dec 2026 only to count the two-digit ISCO codes of each country, with test/gate_isco2c.py)	2026-12-28	-
+(stand-in, not fetched in bulk) Eurostat lfsa_egai2d	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d (one test request: AT, OC24, 2012 and 2019)	2026-12-28	-
+(private, not held) authors' task list, task groups, ability-task link; FRS (2019) EFF scores	not published	-	-

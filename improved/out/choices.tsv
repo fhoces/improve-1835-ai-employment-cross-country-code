@@ -1,0 +1,19 @@
+id	choice	default	alternatives (switch in code/settings.json)	place in the paper	stated or open
+C1	AI progress by ability: shares of the FRS application-ability matrix times EFF scores, summed	nine applications; EFF scores from a file	eff_source: ones (the public 2021 repository sets all to 1); applications_excluded	Figure 3 note; section 3.1.1	stated; EFF scores of FRS (2019) not public
+C2a	Value given to each PIAAC answer	codes 1 (never) to 5 (every day)	answer_scale: zero_4	note 26, note 54 ("5-point scale")	open
+C2b	PIAAC sampling weights in the cell means	weighted (SPFWT0)	use_weights: false	note 26 ("average frequency")	open
+C2c	G_Q05 items skipped after "no computer at work"	coded "never"	ict_skip_as_never: false	not stated	open
+C2d	PIAAC population	all with a valid two-digit ISCO of the current job (ISCO2C)	employed_only (C_D05 = 1)	not stated	open
+C2e	The 33 PIAAC tasks and their 12 groups	read from the authors' file	-	note 26 (only two groups named)	private
+C3	Ability intensity: within each group, sum of linked task frequencies over the group size; summed over groups	as stated	-	note 26	stated
+C3b	Link of 35 abilities to the 33 tasks	read from the authors' file	-	section 3.1.1, note 27 (the 17 abilities not linked)	private
+C4	Exposure: progress weighted by ability intensity, divided by the sum of intensities (FRS form)	normalise	normalise: false	section 3.1.1 ("differs from FRS only in that it relies on PIAAC data")	open
+C5	Cells over which the score is scaled to 0-1	the regression sample	scale_over: all	p. 21 ("full sample of occupation-country cells")	open
+C6	Computer use: weighted share answering yes to G_Q04; terciles pooled over the sample, by rank	rank split (274 each)	tercile_method: values, per_country	note 50; Table 2 note; N 274 each	stated, split rule inferred from N
+C6a	PIAAC year by country	2012; HUN 2017, LTU 2014, MEX 2017; GRC and SVN 2015 (round 2)	-	note 37, note 50	GRC and SVN not named
+C7	Employment growth	100 * (E2019 / E2012 - 1), annual mean of quarters or months	growth: log	equation (1); Table 2 heading	stated
+C7a	Employment: employees and self-employed; EU-LFS, CPS, ENOE; CPS census code to SOC 2010 to ISCO-08; ENOE SINCO to ISCO-08	many-to-many links split equally	crosswalk_split: first	note 35	crosswalks and split not given
+C7b	Free stand-in for EU-LFS records	off (EU-LFS records)	eu_lfs_source: eurostat_lfsa_egai2d; eurostat_age (Y_GE15)	-	stand-in
+C8	Sample	23 countries; ISCO-08 two-digit groups except 01-03, 25, 35, 63, 95; complete cells	countries, excluded_isco2	note 22, note 23, Figure 4 (36 names)	01-03, 25, 35 stated (note 23 for 25, 35); 63, 95 inferred by us from Figure 4
+C9	Regression	OLS, country dummies, unweighted, robust (HC1) s.e., no clustering	se_type: classical	equation (1); Table 2 note; note 52	stated
+C10	Column names of the EU-LFS, CPS and ENOE records	as in settings.json, from the public documentation as known to us	any names, in employment_sources	note 35 names the surveys only	unverified: not checked against the files

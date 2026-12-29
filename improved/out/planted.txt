@@ -1,0 +1,7 @@
+CAUGHT  T1 PIAAC weights dropped: 8 test(s) failed: weighted mean, F_Q02a (1*5+3*1)/4; valid skip after no computer is 'never', G_Q05a (5+9+4)/8; computer share (1+3)/8; scaled exposure, max gap to separate code; tercile agreement with separate code; planted slope, low computer use; planted slope, medium computer use; planted slope, high computer use
+CAUGHT  T2 terciles per country, not pooled: 4 test(s) failed: tercile agreement with separate code; planted slope, low computer use; planted slope, medium computer use; planted slope, high computer use
+CAUGHT  T3 scaling over all cells, excluded occupations too: 4 test(s) failed: scaled exposure, max gap to separate code; planted slope, low computer use; planted slope, medium computer use; planted slope, high computer use
+CAUGHT  T4 valid skips of G_Q05 left missing: 5 test(s) failed: valid skip after no computer is 'never', G_Q05a (5+9+4)/8; scaled exposure, max gap to separate code; planted slope, low computer use; planted slope, medium computer use; planted slope, high computer use
+CAUGHT  T5 ten applications, not nine: 5 test(s) failed: ability progress, max gap to the separate code; scaled exposure, max gap to separate code; planted slope, low computer use; planted slope, medium computer use; planted slope, high computer use
+CAUGHT  T6 classical s.e., not HC1: 1 test(s) failed: HC1 s.e. vs statsmodels
+CAUGHT  T7 growth in log points, not percent change: 3 test(s) failed: planted slope, low computer use; planted slope, medium computer use; planted slope, high computer use
