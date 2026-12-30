@@ -5,8 +5,8 @@
 | Study | Artificial Intelligence and Employment: New Cross-Country Evidence |
 | Authors | Alexandre Georgieff and Raphaela Hyee, 2021 (journal version 2022) |
 | Version used | OECD Social, Employment and Migration Working Paper No. 265, 2021, https://doi.org/10.1787/c2c1d276-en (journal version: Frontiers in Artificial Intelligence 2022, https://doi.org/10.3389/frai.2022.832736) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: the code now exists; it cannot run, because the authors' link of abilities to tasks and two other pieces are not published; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: the code now exists; it cannot run, because the authors' link of abilities to tasks and two other pieces are not published; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Opus 5.5 (search, code and tests), under the census project's improvement protocol |
 | Cost | 6.75 dollars at API list prices: 3.32 for the searches, the code and its checks and 3.43 for the second check and this repository |
