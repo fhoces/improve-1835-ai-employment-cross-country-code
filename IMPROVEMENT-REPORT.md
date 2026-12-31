@@ -5,14 +5,14 @@
 | Study | Artificial Intelligence and Employment: New Cross-Country Evidence |
 | Authors | Alexandre Georgieff and Raphaela Hyee, 2021 (journal version 2022) |
 | Version used | OECD Social, Employment and Migration Working Paper No. 265, 2021, https://doi.org/10.1787/c2c1d276-en (journal version: Frontiers in Artificial Intelligence 2022, https://doi.org/10.3389/frai.2022.832736) |
-| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score before | 3 of 6 since 31 December 2026: with a later report of its own, the OECD posted the average exposure to AI of each of the 36 occupations, an output of this paper; no code is published. The main result, on employment, is at level 2 without this improvement. Before that date: 2 of 6: method described in detail; no code or data published |
 | Census score after | 3 of 6: the code now exists; it cannot run, because the authors' link of abilities to tasks and two other pieces are not published; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Opus 5.5 (search, code and tests), under the census project's improvement protocol |
 | Cost | 6.75 dollars at API list prices: 3.32 for the searches, the code and its checks and 3.43 for the second check and this repository |
 
 ## 1. Summary
-The paper describes its method in detail, and no code or data have been published. This improvement adds Python code, written from the paper, for its main result: Table 2, column 4, where in occupations with high computer use the coefficient on exposure to AI is 85.73 (robust standard error 36.46, 274 country-occupation cells), so that one standard deviation more exposure (0.067) goes with 5.7 percentage points more employment growth from 2012 to 2019. The code goes from the survey records to the four columns of Table 2 and was tested on made-up files only, so the new score means that the method now exists as code that someone holding the missing pieces can run.
+The paper describes its method in detail, and no code or data of the authors was found when this work was done (see the note of 31 December 2026). This improvement adds Python code, written from the paper, for its main result: Table 2, column 4, where in occupations with high computer use the coefficient on exposure to AI is 85.73 (robust standard error 36.46, 274 country-occupation cells), so that one standard deviation more exposure (0.067) goes with 5.7 percentage points more employment growth from 2012 to 2019. The code goes from the survey records to the four columns of Table 2 and was tested on made-up files only, so the score with it means that the method now exists as code that someone holding the missing pieces can run.
 
 ## 2. What the authors published
 The paper and its journal version. The journal version states that the data are public and points to the OECD page of the Survey of Adult Skills (PIAAC); its supplementary file holds more tables and figures of results, not the exposure scores and not the link of abilities to tasks (read on 23 December 2026). On 28 December 2026 these places were searched: the DataCite index (which covers openICPSR, Harvard Dataverse, ICPSR and Zenodo), four GitHub searches by title, author and topic, and the public repository of Felten, Raj and Seamans, whose exposure measure the paper adapts. No package of the authors was found.
@@ -74,3 +74,9 @@ Python 3.11 with pandas 2.2, numpy 1.26 and statsmodels 0.14 (statsmodels for th
 - `improved/test/`: `make_fake.py` (made-up files), `independent.py` (the separate implementation), `test_all.py`, `planted.py`, `gate_isco2c.py` (the count of two-digit occupation codes in the PIAAC public files).
 - `improved/out/`: `checks.txt`, `planted.txt`, `choices.tsv`.
 - `improved/inputs/SOURCES.tsv`: each input, its public address, date and checksum. The inputs themselves are not in the repository.
+
+## Note of 31 December 2026: the level of the study
+
+Some levels of the census changed on this date, after a second assessment of its studies. Nothing in the code or the results of this repository changed. The level of the study as published went from 2 to 3: a file that the OECD posted with a later report holds one output of the paper, the average exposure to AI of each occupation. The improvement no longer raises the level. It still adds code for the exposure of each country and occupation and for the regressions, which the authors did not publish. The file is the spreadsheet of Figure 3.2 of the OECD Employment Outlook 2023, https://stat.link/2q5i1s. It does not hold the exposure by country, which the regressions need, and it was not used here. The census now takes column 1 of Table 2 as the main result (no clear relation over all occupations), and column 4 as a second result; the code computes all four columns. The level with this improvement stays at 3, now equal to the level as published.
+
+31 December 2026: as published 2 to 3 of 6; with this improvement 3 of 6, unchanged.

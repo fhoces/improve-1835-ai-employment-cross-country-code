@@ -4,6 +4,8 @@ OECD Social, Employment and Migration Working Paper No. 265, 2021 (journal versi
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 31 December 2026.** The study as published: 3 of 6. With this improvement: 3 of 6. The level of the study as published went from 2 to 3: a file that the OECD posted with a later report holds one output of the paper, the average exposure to AI of each occupation. The improvement no longer raises the level. It still adds code for the exposure of each country and occupation and for the regressions, which the authors did not publish. See the note of that date at the end of the report.
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written from the paper
 by the census project, for the chain behind Table 2 (exposure to AI and employment growth, 2012 to 2019, by level of computer use), with tests on
 made-up files. Our code has never run on the authors' data. Everything is in `improved/`. It holds none of the authors' materials and no input data.
@@ -11,7 +13,7 @@ made-up files. Our code has never run on the authors' data. Everything is in `im
 ## Where to get the original materials
 
 - **The paper**: https://doi.org/10.1787/c2c1d276-en (journal version: https://doi.org/10.3389/frai.2022.832736). The authors published no code
-  and no data for it. Section 2 of the report lists the places searched.
+  for it. The average exposure of the 36 occupations is posted with a later OECD report (https://stat.link/2q5i1s). Section 2 of the report lists the places searched.
 - **Matrix of AI applications and abilities** (Felten, Raj and Seamans, public): https://github.com/AIOE-Data/AIOE, file
   `Input/mturk_mapping_matrix.dta`. Put it in `inputs/frs/`. The tests need it too.
 - **Progress scores of the nine AI applications** (Felten, Raj and Seamans, 2019): not public; from those authors. File
